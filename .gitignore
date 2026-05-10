@@ -1,2 +1,9 @@
 # Zola 编译目录
 public 
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
