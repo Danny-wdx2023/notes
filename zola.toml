@@ -3,15 +3,20 @@ compile_sass = true
 build_search_index = false
 theme = "terminus"
 title = "danny-wdx2023的笔记"
+taxonomies = [
+    { name = "tags", feed = true },
+    { name = "categories", feed = true },
+]
 
 [markdown]
 github_alerts = true
 
 [markdown.highlighting]
-theme = "monokai"
+theme = "one-dark-pro"
 
 [extra]
 main_menu = [
-    { name = "博客", url = "blog", trailing_slash = true },
-    { name = "OI生活", url = "blog", trailing_slash = true }
+    { name = "博客", url = "blog" },
+    { name = "OI生活", url = "oi" }
 ]
+katex = true
